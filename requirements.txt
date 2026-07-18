@@ -1,0 +1,5 @@
+# This project uses only Python standard library modules
+# (os, shutil, json, logging, smtplib, argparse, urllib, pathlib).
+# No external packages are required.
+#
+# Python 3.8+ recommended.

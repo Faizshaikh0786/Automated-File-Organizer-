@@ -1,0 +1,26 @@
+{
+  "target_directory": "~/Downloads",
+  "categories": {
+    "Images": [".jpg", ".jpeg", ".png", ".gif", ".bmp", ".svg", ".webp"],
+    "Documents": [".pdf", ".doc", ".docx", ".txt", ".xlsx", ".xls", ".ppt", ".pptx", ".csv"],
+    "Archives": [".zip", ".rar", ".7z", ".tar", ".gz"],
+    "Installers": [".exe", ".msi", ".dmg", ".pkg", ".deb"],
+    "Audio": [".mp3", ".wav", ".flac", ".aac"],
+    "Video": [".mp4", ".mov", ".avi", ".mkv"],
+    "Code": [".py", ".js", ".html", ".css", ".json", ".java", ".cpp", ".c"]
+  },
+  "catch_all_folder": "Other",
+  "log_file": "organizer.log",
+  "email": {
+    "enabled": false,
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender_email": "youremail@gmail.com",
+    "sender_app_password": "REPLACE_WITH_APP_PASSWORD",
+    "recipient_email": "youremail@gmail.com"
+  },
+  "slack": {
+    "enabled": false,
+    "webhook_url": "REPLACE_WITH_SLACK_WEBHOOK_URL"
+  }
+}
